@@ -1,0 +1,19 @@
+{
+  "name": "llm_agent",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --env-file=.env index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/genai": "^1.31.0",
+    "@tavily/core": "^0.5.14",
+    "express": "^5.2.1"
+  }
+}
